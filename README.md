@@ -1,6 +1,21 @@
-# Shruti Sanjay Patil
+<div align="center">
 
-### Data Analyst | Data Engineer | United Kingdom
+# SHRUTI PATIL
+
+### Data Analyst | Data Engineer
+
+**[▶ View Netflix-Theme Portfolio](https://shrutyaa.github.io/portfolio/)** · [Download CV](https://shrutyaa.github.io/portfolio/Shruti_Patil_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/shrutisp03)
+
+![SQL](https://img.shields.io/badge/SQL-0a0a0a?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-f6121d?style=for-the-badge&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-0a0a0a?style=for-the-badge&logo=powerbi&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-f6121d?style=for-the-badge&logo=googlebigquery&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-0a0a0a?style=for-the-badge)
+![NLP and RAG](https://img.shields.io/badge/NLP%20%7C%20RAG-f6121d?style=for-the-badge)
+
+</div>
+
+## Data Analyst | Data Engineer | United Kingdom
 
 Data you can trust. Dashboards people actually use.
 
