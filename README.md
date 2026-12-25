@@ -2,6 +2,8 @@
 
 # SHRUTI PATIL
 
+<img src="shruti-avatar.jpg" width="180" alt="Shruti Sanjay Patil">
+
 ### Data Analyst | Data Engineer
 
 **[▶ View Netflix-Theme Portfolio](https://shrutyaa.github.io/portfolio/)** · [Download CV](https://shrutyaa.github.io/portfolio/Shruti_Patil_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/shrutisp03)
